@@ -4,9 +4,7 @@
     <tr>
       <td width="45%">
         Hi, I'm @PratikPawar currently pursuing Bachelors in Artificial Intelligence<br>
-        I am Passionate about solving real-world problems through technology<br>
-        Building AI systems in a galaxy not so far, far away......(yes, fan of star wars btw)<br>
-        The Guitarist Who Codes (Or The Coder Who Guitars?)🎸<br><br>
+        I am Passionate about solving real-world problems through technology<br><br><br>
         <img src="https://komarev.com/ghpvc/?username=PratikPawar1401&label=Profile%20Views&color=0e75b6&style=flat" />
       </td>
       <td width="55%">
